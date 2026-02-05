@@ -1,0 +1,83 @@
+*{
+
+    font-family: "Comic Relief", system-ui;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header{
+
+    margin-top: 47px;
+    margin-left: 42px;
+   
+}
+
+.link-header{
+    color: #17233D;
+    font-weight: 400;
+    line-height: normal;
+    font-size: 14px;
+    text-align: center;
+    margin-right: 36px;
+    cursor: pointer;
+
+}
+
+.button-header{
+
+    border-radius: 6px;
+    border: 1px solid #4CB538;
+    background: #6FBF44;
+    width: 124px;
+    height: 51px;
+    color: #FFF;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: normal;
+    cursor: pointer;
+
+
+}
+.logo-image{
+    width: 534px;
+    height: 467px;
+    display: inline-block;
+    margin-left: 182px;
+}
+
+section{
+    display: inline-block;
+    margin-left: 96px;
+}
+
+h1{
+
+    color: #161A49;
+    line-height: 82px;
+    font-weight: 700;
+    font-size: 62px;
+    width: 582px;
+    margin-top: 342px;
+
+}
+
+p{
+    color: #4B505A;
+    font-weight: 400;
+    line-height: 33px;
+    letter-spacing: 0.5px;
+    width: 493px;
+    margin-top: 47px;
+}
+.button-section{
+
+    color: #6FBF44;
+    font-weight: 500;
+    line-height: normal;
+    font-size: 18px;
+    background: transparent;
+    border: none;
+    margin-top: 55px  ;
+    cursor:pointer;
+}
